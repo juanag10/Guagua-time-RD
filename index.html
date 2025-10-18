@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>GuaguaTime RD - Simulador de Rutas</title>
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="/style.css">
   <link rel="icon" href="img/logo.png" type="image/png">
-  <link rel="manifest" href="carpetajason/manifest.json">
+  <link rel="manifest" href="/carpetajason/manifest.json">
 </head>
 <body>
 
@@ -19,8 +19,7 @@
 
   <div class="page-container">
     <nav class="navbar" aria-label="Navegación principal">
-      <button onclick="menu.hidden^=1" aria-controls="menu" aria-expanded="false">☰ Menú</button>
-      <ul id="menu" class="navbar__menu" hidden>
+      <ul id="menu" class="navbar__menu">
         <li><a href="#" onclick="verInicio()">Inicio</a></li>
         <li><a href="#" onclick="mostrarRuta('ruta1')">27 de Febrero ↔ Luperón</a></li>
         <li><a href="#" onclick="mostrarRuta('ruta2')">Máximo Gómez ↔ Independencia</a></li>
@@ -201,6 +200,6 @@
       sec?.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
   </script>
-  <script type="module" src="app.js"></script>
+  <script type="module" src="/app.js"></script>
 </body>
 </html>

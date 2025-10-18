@@ -81,7 +81,6 @@ body{
   background:#fff;border:1px solid var(--border);border-radius:999px;padding:.48rem .8rem;font-weight:600;
   box-shadow:var(--shadow-xs);
 }
-[hidden]{display:none !important}
 
 /* Paneles */
 .panel{
